@@ -1,0 +1,8 @@
+.flow/
+episodes/
+*.mp4
+*.mov
+*.m4a
+frames_check/
+.DS_Store
+__pycache__/
